@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nepal Social Society</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fa;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:white;
+}
+
+nav a{
+text-decoration:none;
+margin-left:25px;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#FFD700;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(
+rgba(15,76,129,.7),
+rgba(220,20,60,.6)
+),
+url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=80');
+
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+.hero-content{
+max-width:800px;
+}
+
+.hero h1{
+font-size:65px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:linear-gradient(45deg,#DC143C,#FFD700);
+color:white;
+font-size:18px;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+/* SECTION */
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+color:#DC143C;
+margin-bottom:50px;
+}
+
+/* ABOUT */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.about-text{
+font-size:18px;
+line-height:1.8;
+}
+
+/* FEATURES */
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.feature-card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+transition:.4s;
+text-align:center;
+}
+
+.feature-card:hover{
+transform:translateY(-10px);
+}
+
+.feature-card h3{
+margin-bottom:15px;
+color:#0F4C81;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* EVENTS */
+
+.events{
+background:linear-gradient(135deg,#0F4C81,#1f6ca1);
+color:white;
+}
+
+.event-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.event-card{
+background:rgba(255,255,255,.1);
+padding:25px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+.event-card h3{
+margin-bottom:10px;
+}
+
+/* CONTACT */
+
+.contact-form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:15px;
+border:none;
+border-radius:10px;
+background:#f1f1f1;
+}
+
+.contact-form textarea{
+height:150px;
+resize:none;
+}
+
+/* FOOTER */
+
+footer{
+background:#071826;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.social{
+margin-top:15px;
+}
+
+.social a{
+color:white;
+text-decoration:none;
+margin:0 10px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:42px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🇳🇵 Nepal Social Society</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#events">Events</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Nepal Social Society</h1>
+
+<p>
+Connecting Nepali Communities Around The World,
+Preserving Culture, Traditions and Unity.
+</p>
+
+<button class="btn" onclick="joinNow()">
+Join Our Community
+</button>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80">
+
+<div class="about-text">
+
+<p>
+Nepal Social Society is a community organization dedicated to promoting Nepali culture, traditions, language and social harmony. We organize cultural events, educational programs, volunteer activities and social gatherings for Nepali people worldwide.
+</p>
+
+<br>
+
+<p>
+Our mission is to unite Nepali communities and help future generations stay connected to their roots and heritage.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<h2 class="section-title">What We Do</h2>
+
+<div class="features">
+
+<div class="feature-card">
+<h3>🏔 Cultural Programs</h3>
+<p>Promoting Nepali festivals and traditions.</p>
+</div>
+
+<div class="feature-card">
+<h3>🎓 Education Support</h3>
+<p>Helping students and youth development.</p>
+</div>
+
+<div class="feature-card">
+<h3>🤝 Community Events</h3>
+<p>Building strong social connections.</p>
+</div>
+
+<div class="feature-card">
+<h3>❤️ Volunteer Work</h3>
+<p>Serving communities through charity programs.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<h2 class="section-title">Nepal Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80">
+
+</div>
+
+</section>
+
+<!-- EVENTS -->
+
+<section class="events" id="events">
+
+<h2 class="section-title" style="color:white;">
+Upcoming Events
+</h2>
+
+<div class="event-grid">
+
+<div class="event-card">
+<h3>🎉 Dashain Festival 2026</h3>
+<p>Celebrate Nepal's biggest festival together.</p>
+</div>
+
+<div class="event-card">
+<h3>🪔 Tihar Celebration</h3>
+<p>Cultural performances and community gathering.</p>
+</div>
+
+<div class="event-card">
+<h3>🏐 Nepal Sports Day</h3>
+<p>Friendly competitions and networking.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<form class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button class="btn" type="submit">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>Nepal Social Society</h2>
+
+<p>
+Together We Preserve Our Heritage And Build A Stronger Community.
+</p>
+
+<div class="social">
+<a href="#">Facebook</a>
+<a href="#">Instagram</a>
+<a href="#">YouTube</a>
+</div>
+
+<br>
+
+<p>© 2026 Nepal Social Society. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+function joinNow(){
+alert("Welcome to Nepal Social Society!");
+}
+
+</script>
+
+</body>
+</html>
